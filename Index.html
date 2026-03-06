@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Exam Generator</title>
+    <link rel="stylesheet" href="/assets/css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h1>AI Exam Builder</h1>
+            </div>
+            <div class="nav-links">
+                <a href="#" class="nav-link" data-page="home">
+                    <span class="nav-icon">🏠</span>
+                    <span>Home</span>
+                </a>
+                <a href="#" class="nav-link active" data-page="learning">
+                    <span class="nav-icon">📚</span>
+                    <span>Learning</span>
+                </a>
+                <a href="#" class="nav-link" data-page="profile">
+                    <span class="nav-icon">📊</span>
+                    <span>Profile</span>
+                </a>
+            </div>
+            <button class="theme-toggle" id="theme-toggle" title="Toggle dark mode">
+                <span class="theme-icon">🌙</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ========== HOME PAGE ========== -->
+    <div class="page-content" id="page-home">
+        <div class="home-container">
+            <section class="hero-section">
+                <h1>Welcome to AI Examination Builder</h1>
+                <p class="hero-description">
+                    Create, manage, and analyze your exam performance with AI-powered question generation.
+                </p>
+                <div class="hero-actions">
+                    <button class="btn-primary" onclick="navigateToPage('learning')">Start Learning</button>
+                    <button class="btn-secondary" onclick="navigateToPage('profile')">View Analytics</button>
+                </div>
+            </section>
+
+            <section class="features-section">
+                <h2>Features</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🤖</div>
+                        <h3>AI-Generated Questions</h3>
+                        <p>Generate MCQ, open, and essay questions from your learning modules using advanced AI</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📈</div>
+                        <h3>Performance Analytics</h3>
+                        <p>Track your scores and progress across different question types and difficulty levels</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📁</div>
+                        <h3>Module Management</h3>
+                        <p>Organize your learning materials in folders and easily access them anytime</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎯</div>
+                        <h3>Adaptive Learning</h3>
+                        <p>Choose difficulty levels and question types tailored to your learning needs</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- ========== LEARNING PAGE ========== -->
+    <div class="page-content active" id="page-learning">
+    <!-- Main layout wrapper -->
+    <div class="page-container">
+
+        <!-- App Explanation Section -->
+        <section class="app-info">
+            <h1>AI Examination Builder</h1>
+            <p>
+                Upload or select a learning module containing your course material.
+                Then configure how you want your exam to look and generate or recall questions.
+            </p>
+
+            <!-- 🧠 Module Manager - eIfinder File Browser -->
+            <div class="module-manager">
+                <h3 style="margin-bottom: 12px; font-size: 1rem; color: var(--color-primary-dark);">📚 Learning Modules</h3>
+                
+                <div class="eifinder-container">
+                    <!-- Toolbar -->
+                    <div class="eifinder-toolbar">
+                        <button id="eifinder-upload-btn" class="primary" title="Upload files">
+                            <span class="icon-upload"></span>
+                            Upload
+                        </button>
+                        <button id="eifinder-new-folder-btn" title="Create new folder">
+                            <span class="icon-new-folder"></span>
+                            New Folder
+                        </button>
+                        <div class="separator"></div>
+                        <button id="eifinder-copy-btn" disabled title="Copy (Ctrl+C)">
+                            📋 Copy
+                        </button>
+                        <button id="eifinder-cut-btn" disabled title="Cut (Ctrl+X)">
+                            ✂️ Cut
+                        </button>
+                        <button id="eifinder-paste-btn" disabled title="Paste (Ctrl+V)">
+                            📄 Paste
+                        </button>
+                        <div class="separator"></div>
+                        <button id="eifinder-delete-btn" disabled title="Delete selected">
+                            <span class="icon-delete"></span>
+                            Delete
+                        </button>
+                        <button id="eifinder-rename-btn" disabled title="Rename">
+                            <span class="icon-rename"></span>
+                            Rename
+                        </button>
+                        <input type="file" id="eifinder-file-input" accept=".ppt,.pptx" multiple style="display: none;" />
+                    </div>
+
+                    <!-- Breadcrumb -->
+                    <div class="eifinder-breadcrumb" id="eifinder-breadcrumb">
+                        <span class="breadcrumb-item active">
+                            <span class="icon-home"></span>
+                            <span>My Modules</span>
+                        </span>
+                    </div>
+
+                    <!-- Browser Area -->
+                    <div class="eifinder-browser">
+                        <!-- Folder Tree Sidebar -->
+                        <div class="eifinder-sidebar">
+                            <div class="folder-tree" id="folder-tree">
+                                <div class="folder-tree-item active" data-folder-id="root">
+                                    <span class="folder-icon icon-home"></span>
+                                    <span class="folder-name">My Modules</span>
+                                </div>
+                                <!-- Dynamic folders will be inserted here -->
+                            </div>
+                        </div>
+
+                        <!-- File Grid -->
+                        <div class="eifinder-content" id="eifinder-content">
+                            <div class="file-grid" id="file-grid">
+                                <!-- Files and folders will be dynamically inserted here -->
+                            </div>
+                            
+                            <!-- Terms Section -->
+                            <div id="terms-section" style="margin-top: 30px; padding: 20px; border-top: 1px solid var(--color-border); display: none;">
+                                <h3>📚 Terms & Definitions</h3>
+                                
+                                <!-- Add Term Form -->
+                                <div id="add-term-form" style="background: var(--color-bg-light); padding: 15px; border-radius: 8px; margin-bottom: 20px;">
+                                    <h4 style="margin-top: 0;">Add New Term</h4>
+                                    <div style="display: grid; gap: 10px;">
+                                        <input type="text" id="term-input" placeholder="Term name" style="padding: 8px; border: 1px solid var(--color-border); border-radius: 4px;">
+                                        <textarea id="explanation-input" placeholder="Explanation" rows="2" style="padding: 8px; border: 1px solid var(--color-border); border-radius: 4px; font-family: inherit;"></textarea>
+                                        <textarea id="example-input" placeholder="Example" rows="2" style="padding: 8px; border: 1px solid var(--color-border); border-radius: 4px; font-family: inherit;"></textarea>
+                                        <button id="add-term-btn" style="padding: 8px 16px; background: var(--color-primary); color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: 600;">➕ Add Term</button>
+                                    </div>
+                                </div>
+                                
+                                <!-- Terms List -->
+                                <div id="terms-list" style="display: grid; gap: 12px;">
+                                    <p class="placeholder">No terms yet. Add one above!</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Selected files indicator -->
+                <div id="selection-info" style="margin-top: 12px; font-size: 0.85rem; color: var(--color-text-muted);"></div>
+            </div>
+        </section>
+
+
+        <!-- Exam Settings Section -->
+        <section class="exam-settings">
+            <h2>Exam Settings</h2>
+
+            <!-- Mode Toggle: Generate vs Recall vs Terms -->
+            <div class="form-group">
+                <span class="label">Question Mode</span>
+                <div class="toggle-group" id="mode-toggle">
+                    <label>
+                        <input type="radio" name="mode" value="generate" checked />
+                        <span>Generate</span>
+                    </label>
+                    <label>
+                        <input type="radio" name="mode" value="recall" />
+                        <span>Recall</span>
+                    </label>
+                    <label>
+                        <input type="radio" name="mode" value="terms" />
+                        <span>Terms</span>
+                    </label>
+                </div>
+            </div>
+            <!-- Question Type Toggle -->
+            <div class="form-group" id="question-type-group">
+                <span class="label">Question Type</span>
+                <div class="toggle-group" id="question-type-toggle">
+                    <label>
+                        <input type="radio" name="questionType" value="mcq" checked />
+                        <span>MCQ</span>
+                    </label>
+                    <label>
+                        <input type="radio" name="questionType" value="open" />
+                        <span>Open Q</span>
+                    </label>
+                    <label>
+                        <input type="radio" name="questionType" value="essay" />
+                        <span>Essay</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Recall Mode: Question Mix Options (hidden by default) -->
+            <div class="form-group hidden" id="recall-mix-group">
+                <span class="label">Question Mix</span>
+                <div class="question-mix-inputs">
+                    <div class="mix-input-row">
+                        <label for="mcq-count">MCQ:</label>
+                        <input type="range" id="mcq-count" min="0" max="20" value="0" />
+                        <span class="mix-counter"><span id="mcq-counter">0</span> / <span id="mcq-max">0</span></span>
+                    </div>
+                    <div class="mix-input-row">
+                        <label for="open-count">Open Q:</label>
+                        <input type="range" id="open-count" min="0" max="20" value="0" />
+                        <span class="mix-counter"><span id="open-counter">0</span> / <span id="open-max">0</span></span>
+                    </div>
+                    <div class="mix-input-row">
+                        <label for="essay-count">Essay:</label>
+                        <input type="range" id="essay-count" min="0" max="20" value="0" />
+                        <span class="mix-counter"><span id="essay-counter">0</span> / <span id="essay-max">0</span></span>
+                    </div>
+                </div>
+            </div>
+            
+                <!-- Question Amount Slider (for Generate mode) -->
+                 <div class="form-group" id="question-amount-group">
+                    <span class="label">Number of Questions</span>
+                    <div class="slider-row">
+                        <input 
+                            type="range" 
+                            id="question-amount" 
+                            min="1" 
+                            max="20" 
+                            value="5" 
+                        />
+                        <input 
+                            type="number" 
+                            id="question-amount-counter" 
+                            min="1" 
+                            max="20" 
+                            value="5"
+                        />
+                    </div>
+                </div>
+            <!-- Difficulty Toggle -->
+            <div class="form-group">
+                <span class="label">Difficulty</span>
+                <div class="toggle-group" id="difficulty-toggle">
+                    <label>
+                        <input type="radio" name="difficulty" value="mixed" checked />
+                        <span>Mixed</span>
+                    </label>
+                    <label>
+                        <input type="radio" name="difficulty" value="low" />
+                        <span>Low level</span>
+                    </label>
+                    <label>
+                        <input type="radio" name="difficulty" value="high" />
+                        <span>High level</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Settings Actions -->
+            <div class="settings-actions">
+                <button id="generate-exam-btn" type="button">Generate Questions</button>
+            </div>
+            
+            <!-- Terms Filter (hidden by default, shown in Terms mode) -->
+            <div class="form-group hidden" id="terms-filter-group">
+                <span class="label">Filter by Module</span>
+                <select id="terms-module-filter">
+                    <option value="all">All Modules</option>
+                    <!-- Populated by JS -->
+                </select>
+                
+                <span class="label">Filter by Date</span>
+                <select id="terms-date-filter">
+                    <option value="all">All Dates</option>
+                    <!-- Populated by JS -->
+                </select>
+            </div>
+        </section>
+
+        <!-- Exam Content Section -->
+        <section class="exam-container">
+            <h2>Your Examination</h2>
+            
+            <div id="exam-content">
+                <!-- Questions, input boxes, and corrections will be injected here -->
+                <p class="placeholder">Your questions will appear here once generated.</p>
+            </div>
+
+            <div class="exam-actions">
+                <button id="submit-answers-btn" disabled>Submit Answers</button>
+            </div>
+        </section>
+
+    </div>
+    </div>
+
+    <!-- ========== PROFILE PAGE ========== -->
+    <div class="page-content" id="page-profile">
+        <div class="profile-container">
+            <section class="profile-header">
+                <h1>Performance Dashboard</h1>
+                <p>Track your exam performance across all modules</p>
+            </section>
+
+            <!-- Dashboard Filters -->
+            <section class="dashboard-filters">
+                <div class="filter-group">
+                    <label for="dashboard-folder-filter">
+                        <span class="filter-icon">📁</span>
+                        Filter by Course:
+                    </label>
+                    <select id="dashboard-folder-filter">
+                        <option value="all">All Courses</option>
+                        <!-- Populated dynamically -->
+                    </select>
+                </div>
+            </section>
+
+            <section class="analytics-summary">
+                <div class="summary-card">
+                    <div class="summary-icon">📝</div>
+                    <div class="summary-content">
+                        <h3 id="total-submissions">0</h3>
+                        <p>Total Exams</p>
+                    </div>
+                </div>
+                <div class="summary-card">
+                    <div class="summary-icon">📚</div>
+                    <div class="summary-content">
+                        <h3 id="modules-studied">0</h3>
+                        <p>Modules Studied</p>
+                    </div>
+                </div>
+                <div class="summary-card">
+                    <div class="summary-icon">⭐</div>
+                    <div class="summary-content">
+                        <h3 id="average-score">0%</h3>
+                        <p>Average Score</p>
+                    </div>
+                </div>
+                <div class="summary-card">
+                    <div class="summary-icon">🎯</div>
+                    <div class="summary-content">
+                        <h3 id="total-questions">0</h3>
+                        <p>Questions Answered</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="module-analytics-section">
+                <h2>Module Performance</h2>
+                <div id="module-analytics-container">
+                    <!-- Module analytics cards will be dynamically inserted here -->
+                    <p class="placeholder">No analytics data available yet. Complete some exams to see your performance!</p>
+                </div>
+            </section>
+
+            <section class="bad-grades-section" style="display: none;">
+                <h2>⚠️ Questions to Improve (Scoring Below 70%)</h2>
+                <div class="bad-grades-controls">
+                    <label for="bad-grades-filter">Filter by Module:</label>
+                    <select id="bad-grades-filter">
+                        <option value="">All Modules</option>
+                    </select>
+                </div>
+                <div id="bad-grades-container">
+                    <p class="placeholder">No problematic questions yet. Keep studying!</p>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 AI Examination Tool – Powered by LLM technology</p>
+    </footer>
+
+    <script src="/assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,219 @@
+{
+  "created_at": "2026-03-04T12:03:25.377Z",
+  "last_updated": "2026-03-04T12:03:25.377Z",
+  "module_id": "mod_1772624419307",
+  "module_title": "Ethiek - H2-Geluk als norm 2526",
+  "total_count": 15,
+  "questions": [
+    {
+      "question": "Wat is volgens Aristoteles het hoogste goed?",
+      "options": [
+        "Geluk (eudaimonia)",
+        "Rijkdom",
+        "Kennis",
+        "Gezondheid"
+      ],
+      "correct_answer": "A",
+      "topic": "Aristoteles’ ethiek",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat betekent 'eudaimonistische ethiek'?",
+      "options": [
+        "De ethiek van het goede leven",
+        "De ethiek van de regels",
+        "De ethiek van de plichten",
+        "De ethiek van de deugden"
+      ],
+      "correct_answer": "A",
+      "topic": "Eudaimonistische ethiek",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een kenmerk van praktische wetenschap volgens Aristoteles?",
+      "options": [
+        "Gericht op kennis",
+        "Gericht op juiste beslissingen",
+        "Gericht op productie",
+        "Gericht op theorie"
+      ],
+      "correct_answer": "B",
+      "topic": "Praktische wetenschap",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is het verschil tussen poiesis en praxis?",
+      "options": [
+        "Doel buiten zichzelf vs. doel in zichzelf",
+        "Kennis vs. ervaring",
+        "Handelen vs. denken",
+        "Actie vs. inactiviteit"
+      ],
+      "correct_answer": "A",
+      "topic": "Praxis en poiesis",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de definitie van een deugd volgens Aristoteles?",
+      "options": [
+        "Een karakterhouding die ons in staat stelt keuzes te maken",
+        "Een theoretische kennis",
+        "Een tijdelijke emotie",
+        "Een externe factor"
+      ],
+      "correct_answer": "A",
+      "topic": "Deugdenleer",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat houdt het concept 'mesotis' in?",
+      "options": [
+        "Het juiste midden tussen twee ondeugden",
+        "Een extreem gedrag",
+        "Een theoretische benadering",
+        "Een morele regel"
+      ],
+      "correct_answer": "A",
+      "topic": "Deugdenleer",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een dianoëtische deugd?",
+      "options": [
+        "Praktische wijsheid",
+        "Karakterdeugd",
+        "Kennis",
+        "Emotionele intelligentie"
+      ],
+      "correct_answer": "A",
+      "topic": "Dianoëtische deugden",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke van de volgende is geen component van geluk volgens Aristoteles?",
+      "options": [
+        "Rijkdom",
+        "Genot",
+        "Kennis",
+        "Gezondheid"
+      ],
+      "correct_answer": "C",
+      "topic": "Inhoud van het geluk",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de rol van de rede in Aristoteles’ ethiek?",
+      "options": [
+        "Het bepalen van het juiste midden",
+        "Het creëren van wetten",
+        "Het belonen van deugden",
+        "Het straffen van ondeugden"
+      ],
+      "correct_answer": "A",
+      "topic": "Deugdenleer",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat betekent 'phronèsis'?",
+      "options": [
+        "Praktische wijsheid",
+        "Theoretische wijsheid",
+        "Emotionele wijsheid",
+        "Sociale wijsheid"
+      ],
+      "correct_answer": "A",
+      "topic": "Dianoëtische deugden",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is een belangrijk kenmerk van de ethiek van Aristoteles?",
+      "options": [
+        "Radicaal humanistisch",
+        "Regels en verplichtingen",
+        "Individuele vrijheid",
+        "Absolute waarheden"
+      ],
+      "correct_answer": "A",
+      "topic": "Algemene ethiek",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de focus van deugdenethiek?",
+      "options": [
+        "Normen en waarden",
+        "Regels en verplichtingen",
+        "Persoonlijke ontwikkeling",
+        "Collectieve belangen"
+      ],
+      "correct_answer": "C",
+      "topic": "Deugdenethiek",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Welke van de volgende is een secundaire voorwaarde voor geluk?",
+      "options": [
+        "Vrijheid",
+        "Deugdzaam handelen",
+        "Kennis",
+        "Regels"
+      ],
+      "correct_answer": "A",
+      "topic": "Inhoud van het geluk",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is de rol van de burger in de ethiek van Aristoteles?",
+      "options": [
+        "Deelname aan de politieke gemeenschap",
+        "Voldoen aan regels",
+        "Zichzelf verbeteren",
+        "Zorg voor anderen"
+      ],
+      "correct_answer": "A",
+      "topic": "Ethiek van de burger",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    },
+    {
+      "question": "Wat is volgens Aristoteles de relatie tussen deugd en geluk?",
+      "options": [
+        "Deugd is noodzakelijk voor geluk",
+        "Geluk is onafhankelijk van deugd",
+        "Deugd en geluk zijn hetzelfde",
+        "Geluk leidt tot deugd"
+      ],
+      "correct_answer": "A",
+      "topic": "Relatie tussen deugd en geluk",
+      "cognitive_level": "low",
+      "bloom_level": 2,
+      "question_type": "mcq"
+    }
+  ]
+}

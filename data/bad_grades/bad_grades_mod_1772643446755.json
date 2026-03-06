@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-03-04T18:07:38.425Z",
+  "last_updated": "2026-03-04T18:07:38.425Z",
+  "module_id": "mod_1772643446755",
+  "total_count": 2,
+  "questions": [
+    {
+      "question": "Wat bepaalt artikel 5.67 BW over gemengde contracten?",
+      "type": "mcq",
+      "user_answer": "A",
+      "correct_answer": "B",
+      "feedback": "",
+      "key_points_covered": [],
+      "key_points_missed": [],
+      "topic": "unknown",
+      "cognitive_level": "high",
+      "bloom_level": null,
+      "question_type": "mcq",
+      "flagged_at": "2026-03-04T18:07:38.425Z",
+      "regeneration_attempts": 0
+    },
+    {
+      "question": "Welke van de volgende contracten kan onderworpen zijn aan een vormvereiste?",
+      "type": "mcq",
+      "user_answer": "A",
+      "correct_answer": "C",
+      "feedback": "",
+      "key_points_covered": [],
+      "key_points_missed": [],
+      "topic": "unknown",
+      "cognitive_level": "high",
+      "bloom_level": null,
+      "question_type": "mcq",
+      "flagged_at": "2026-03-04T18:07:38.425Z",
+      "regeneration_attempts": 0
+    }
+  ]
+}

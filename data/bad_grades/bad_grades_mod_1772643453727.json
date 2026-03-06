@@ -1,0 +1,23 @@
+{
+  "created_at": "2026-03-04T18:13:33.933Z",
+  "last_updated": "2026-03-04T18:13:33.933Z",
+  "module_id": "mod_1772643453727",
+  "total_count": 1,
+  "questions": [
+    {
+      "question": "Wat is de rol van de staat in het kader van wilsautonomie?",
+      "type": "mcq",
+      "user_answer": "D",
+      "correct_answer": "B",
+      "feedback": "",
+      "key_points_covered": [],
+      "key_points_missed": [],
+      "topic": "unknown",
+      "cognitive_level": "low",
+      "bloom_level": null,
+      "question_type": "mcq",
+      "flagged_at": "2026-03-04T18:13:33.933Z",
+      "regeneration_attempts": 0
+    }
+  ]
+}
